@@ -7,8 +7,8 @@ public class Servis
         return new Servis();
     }
 
-    public string generateId()
+    public void generateId(Sprzet sprzet)
     {
-        return Guid.NewGuid().ToString();
+        sprzet.Id = Guid.NewGuid().ToString();
     }
 }
