@@ -1,0 +1,15 @@
+A:\.Projects\APBD\apbd-cw2-s32798-git\ConsoleApp1\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.exe
+A:\.Projects\APBD\apbd-cw2-s32798-git\ConsoleApp1\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.deps.json
+A:\.Projects\APBD\apbd-cw2-s32798-git\ConsoleApp1\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.runtimeconfig.json
+A:\.Projects\APBD\apbd-cw2-s32798-git\ConsoleApp1\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.dll
+A:\.Projects\APBD\apbd-cw2-s32798-git\ConsoleApp1\ConsoleApp1\bin\Debug\net9.0\ConsoleApp1.pdb
+A:\.Projects\APBD\apbd-cw2-s32798-git\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+A:\.Projects\APBD\apbd-cw2-s32798-git\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.AssemblyInfoInputs.cache
+A:\.Projects\APBD\apbd-cw2-s32798-git\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.AssemblyInfo.cs
+A:\.Projects\APBD\apbd-cw2-s32798-git\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+A:\.Projects\APBD\apbd-cw2-s32798-git\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.sourcelink.json
+A:\.Projects\APBD\apbd-cw2-s32798-git\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.dll
+A:\.Projects\APBD\apbd-cw2-s32798-git\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\refint\ConsoleApp1.dll
+A:\.Projects\APBD\apbd-cw2-s32798-git\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.pdb
+A:\.Projects\APBD\apbd-cw2-s32798-git\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\ConsoleApp1.genruntimeconfig.cache
+A:\.Projects\APBD\apbd-cw2-s32798-git\ConsoleApp1\ConsoleApp1\obj\Debug\net9.0\ref\ConsoleApp1.dll

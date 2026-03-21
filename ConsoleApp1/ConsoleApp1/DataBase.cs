@@ -2,7 +2,7 @@
 
 public class DataBase
 {
-    public List<Czlowiek>  czlowiek { get; }
-    public List<Sprzet> sprzets { get; }
-    public List<Wypozyczenie> Wypozyczenie { get; }
+    public List<Czlowiek> czlowiek { get; } = new();
+    public List<Sprzet> sprzets { get; }= new();
+    public List<Wypozyczenie> Wypozyczenie { get; }= new();
 }
